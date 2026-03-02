@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aethel - Vestuário de Linho de Luxo</title>
+    <!-- Carregamento do Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <style>
+        /* Definindo a paleta de cores e fontes personalizadas do Tailwind */
+        :root {
+            --color-navy: #0F172A; /* Azul Marinho (Slate-900) */
+            --color-beige: #F5F5DC; /* Bege/Creme */
+            --color-white: #FFFFFF;
+        }
+
+        .font-sans {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-serif-elegant {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .bg-navy { background-color: var(--color-navy); }
+        .text-navy { color: var(--color-navy); }
+        .bg-beige { background-color: var(--color-beige); }
+        .text-beige { color: var(--color-beige); }
+
+        /* Custom scrollbar for subtle aesthetic */
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        body::-webkit-scrollbar-thumb {
+            background-color: var(--color-navy);
+            border-radius: 10px;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: 'var(--color-navy)',
+                        beige: 'var(--color-beige)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased text-navy bg-white">
+
+    <!-- Cabeçalho (Header) e Navegação --><header class="bg-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo (Anjo com Coroa) --><a href="#" class="flex items-center space-x-2 text-3xl font-serif-elegant font-bold text-navy tracking-widest">
+                <!-- Ícone Estilizado: Anjo (Asas) + Coroa (Sofisticação) --><span class="text-3xl" style="line-height: 1;">👑</span> 
+                <span class="hidden sm:inline">Aethel</span>
+            </a>
+
+            <!-- Navegação (Desktop) --><nav class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-wider">
+                <a href="#colecao" class="text-navy hover:text-gray-600 transition duration-300">Coleção</a>
+                <a href="#camisas" class="text-navy hover:text-gray-600 transition duration-300">Camisas</a>
+                <a href="#calcas" class="text-navy hover:text-gray-600 transition duration-300">Calças</a>
+                <a href="#sobre" class="text-navy hover:text-gray-600 transition duration-300">A Marca</a>
+            </nav>
+
+            <!-- Ícones de Ação (Carrinho/Perfil) --><div class="flex items-center space-x-4">
+                <button class="text-navy hover:text-gray-600 transition duration-300 p-2">
+                    <!-- Ícone de Perfil (Lucide icon, assuming availability) --><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </button>
+                <button class="text-navy hover:text-gray-600 transition duration-300 p-2">
+                    <!-- Ícone de Carrinho (Lucide icon) --><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 12.08a2 2 0 0 0 2 1.92h9.23a2 2 0 0 0 2-1.92L23 6H6"/></svg>
+                </button>
+                <!-- Menu Hamburger (Mobile) --><button class="md:hidden text-navy p-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="12" y2="12"/><line x1="3" x2="21" y1="6" y2="6"/><line x1="3" x2="21" y1="18" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero - Alto Impacto --><section class="bg-navy text-white h-[60vh] md:h-[80vh] flex items-center justify-center p-4">
+        <div class="text-center max-w-4xl">
+            <h1 class="text-4xl sm:text-6xl md:text-8xl font-serif-elegant font-light tracking-tight mb-4 animate-fadeIn">
+                O Luxo do Linho. A Essência de <span class="text-beige font-semibold">Aethel</span>.
+            </h1>
+            <p class="text-lg sm:text-xl font-light opacity-80 mb-8 animate-fadeIn delay-300">
+                Puro Linho. Design Impecável. Cores Clássicas.
+            </p>
+            <a href="#colecao" class="inline-block px-8 py-3 text-sm font-medium uppercase tracking-widest bg-white text-navy rounded-full transition duration-300 hover:bg-beige hover:text-navy shadow-lg">
+                Descubra a Coleção
+            </a>
+        </div>
+    </section>
+
+    <!-- Seção de Destaque - O Foco no Linho --><section id="sobre" class="py-16 md:py-24 bg-beige text-navy px-4">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+            <div class="md:col-span-3 space-y-6"> 
+                <!-- Ocupa todo o espaço após a remoção do ícone 'L' -->
+                <h2 class="text-3xl md:text-5xl font-serif-elegant font-light mb-4">
+                    A Nobreza do Linho
+                </h2>
+                <p class="text-lg font-light leading-relaxed">
+                    Na Aethel, elevamos o linho ao patamar da alta costura. Nossa curadoria se concentra na pureza da fibra, oferecendo peças que respiram elegância e atemporalidade. O linho não é apenas um tecido, é uma escolha de vida que valoriza o conforto e a sofisticação discreta.
+                </p>
+                <p class="text-md font-medium text-navy/70">
+                    Paleta em Azul Marinho, Bege e Branco: A Tríade da Elegância Clássica.
+                </p>
+            </div>
+            <!-- Conteúdo removido anteriormente -->
+        </div>
+    </section>
+
+    <!-- Showcase de Produtos - Camisas de Linho --><section id="camisas" class="py-16 md:py-24 bg-white text-navy px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-serif-elegant font-light text-center mb-12">
+                Camisas de Linho — A Leveza Impecável
+            </h2>
+            
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+                <!-- Produto 1: Camisa Branca --><div class="group">
+                    <div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://placehold.co/800x1000/FFFFFF/0F172A?text=CAMISA+LINHO+BRANCA" 
+                             alt="" 
+                             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x1000/FFFFFF/0F172A?text=CAMISA+LINHO+BRANCA';">
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-lg font-serif-elegant tracking-wider">Camisa Clássica</h3>
+                        <p class="text-sm font-light text-gray-600">Alabastro | R$ 890,00</p>
+                    </div>
+                </div>
+                
+                <!-- Produto 2: Camisa Azul Marinho --><div class="group">
+                    <div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://placehold.co/800x1000/0F172A/FFFFFF?text=CAMISA+LINHO+NAVY" 
+                             alt="" 
+                             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x1000/0F172A/FFFFFF?text=CAMISA+LINHO+NAVY';">
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-lg font-serif-elegant tracking-wider">Camisa Atena</h3>
+                        <p class="text-sm font-light text-gray-600">Marinho | R$ 950,00</p>
+                    </div>
+                </div>
+
+                <!-- Produto 3: Camisa Bege --><div class="group">
+                    <div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://placehold.co/800x1000/F5F5DC/0F172A?text=CAMISA+LINHO+BEGE" 
+                             alt="" 
+                             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x1000/F5F5DC/0F172A?text=CAMISA+LINHO+BEGE';">
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-lg font-serif-elegant tracking-wider">Camisa Riviera</h3>
+                        <p class="text-sm font-light text-gray-600">Areia | R$ 890,00</p>
+                    </div>
+                </div>
+
+                 <!-- Produto 4: Camisa Listrada (Navy/Branco) --><div class="group">
+                    <div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://placehold.co/800x1000/CCCCCC/0F172A?text=CAMISA+LINHO+LISTRADA" 
+                             alt="" 
+                             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x1000/CCCCCC/0F172A?text=CAMISA+LINHO+LISTRADA';">
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-lg font-serif-elegant tracking-wider">Camisa Náutica</h3>
+                        <p class="text-sm font-light text-gray-600">Listras | R$ 990,00</p>
+                    </div>
+                </div>
+
+                <!-- Produto 5: Camisa Lótus (Novo Produto Adicionado) --><div class="group">
+                    <div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://luxoloja.com.br/cdn/shop/files/Design_sem_nome_2_5c0b0702-78b5-43c8-89be-af24a1706442.jpg?v=1749046522" 
+                             alt="Camisa de linho cor de rosa" 
+                             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x1000/FFC0CB/0F172A?text=CAMISA+LINHO+ROSA';">
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-lg font-serif-elegant tracking-wider">Camisa Lótus</h3>
+                        <p class="text-sm font-light text-gray-600">Rosa Antigo | R$ 920,00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-16">
+                <a href="#" class="inline-block px-8 py-3 text-sm font-medium uppercase tracking-widest bg-navy text-white rounded-full transition duration-300 hover:bg-navy/90 shadow-lg">
+                    Ver Toda a Coleção de Camisas
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner de Transição (Navy) --><section class="bg-navy text-beige py-16 md:py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-2xl md:text-3xl font-serif-elegant italic font-light">
+                "O verdadeiro luxo é a ausência de pressa."
+            </p>
+        </div>
+    </section>
+
+    <!-- Showcase de Produtos - Calças de Linho --><section id="calcas" class="py-16 md:py-24 bg-beige text-navy px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-serif-elegant font-light text-center mb-12">
+                Calças de Linho — Estrutura e Fluidez
+            </h2>
+            
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+                <!-- Produto 5: Calça Bege/Natural --><div class="group">
+                    <div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://placehold.co/800x1000/F5F5DC/0F172A?text=CALÇA+LINHO+BEGE" 
+                             alt="" 
+                             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x1000/F5F5DC/0F172A?text=CALÇA+LINHO+BEGE';">
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-lg font-serif-elegant tracking-wider">Calça Pantheon</h3>
+                        <p class="text-sm font-light text-gray-600">Areia | R$ 1.200,00</p>
+                    </div>
+                </div>
+                
+                <!-- Produto 6: Calça Azul Marinho --><div class="group">
+                    <div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://placehold.co/800x1000/0F172A/FFFFFF?text=CALÇA+LINHO+NAVY" 
+                             alt="" 
+                             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x1000/0F172A/FFFFFF?text=CALÇA+LINHO+NAVY';">
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-lg font-serif-elegant tracking-wider">Calça Capri</h3>
+                        <p class="text-sm font-light text-gray-600">Marinho | R$ 1.350,00</p>
+                    </div>
+                </div>
+
+                <!-- Produto 7: Calça Branca --><div class="group">
+                    <div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://placehold.co/800x1000/FFFFFF/0F172A?text=CALÇA+LINHO+BRANCA" 
+                             alt="" 
+                             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x1000/FFFFFF/0F172A?text=CALÇA+LINHO+BRANCA';">
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-lg font-serif-elegant tracking-wider">Calça Verona</h3>
+                        <p class="text-sm font-light text-gray-600">Alabastro | R$ 1.200,00</p>
+                    </div>
+                </div>
+
+                 <!-- Produto 8: Calça Portofino (Novo Produto) --><div class="group">
+                    <div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://elegantus.com.br/cdn/shop/files/16488670942aef4473bd935a77db00003d8be94a6b.webp?v=1750790963&width=1340" 
+                             alt="Calça de linho azul claro da Elegantus" 
+                             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x1000/0F172A/F5F5DC?text=CALÇA+LINHO+AZUL+CLARO';">
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-lg font-serif-elegant tracking-wider">Calça Portofino</h3>
+                        <p class="text-sm font-light text-gray-600">Azul Claro | R$ 1.250,00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-16">
+                <a href="#" class="inline-block px-8 py-3 text-sm font-medium uppercase tracking-widest bg-navy text-white rounded-full transition duration-300 hover:bg-navy/90 shadow-lg">
+                    Ver Toda a Coleção de Calças
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé (Footer) --><footer class="bg-navy text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+            
+            <!-- Coluna 1: Logo e Slogan --><div class="col-span-2 md:col-span-1 space-y-4">
+                <div class="flex items-center space-x-2 text-2xl font-serif-elegant font-bold text-beige tracking-widest">
+                    <span style="line-height: 1;">👑</span> Aethel
+                </div>
+                <p class="text-sm font-light text-white/70">
+                    Vestindo a Nobreza da Simplicidade.
+                </p>
+            </div>
+
+            <!-- Coluna 2: Ajuda --><div>
+                <h4 class="text-lg font-medium mb-3 uppercase tracking-wider text-beige">Ajuda</h4>
+                <ul class="space-y-2 text-sm font-light">
+                    <li><a href="#" class="hover:text-beige transition duration-300">Fale Conosco</a></li>
+                    <li><a href="#" class="hover:text-beige transition duration-300">Trocas e Devoluções</a></li>
+                    <li><a href="#" class="hover:text-beige transition duration-300">Guia de Tamanhos</a></li>
+                    <li><a href="#" class="hover:text-beige transition duration-300">Política de Privacidade</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Empresa --><div>
+                <h4 class="text-lg font-medium mb-3 uppercase tracking-wider text-beige">A Marca</h4>
+                <ul class="space-y-2 text-sm font-light">
+                    <li><a href="#sobre" class="hover:text-beige transition duration-300">Nossa História</a></li>
+                    <li><a href="#" class="hover:text-beige transition duration-300">Sustentabilidade</a></li>
+                    <li><a href="#" class="hover:text-beige transition duration-300">Carreiras</a></li>
+                    <li><a href="#" class="hover:text-beige transition duration-300">Localização</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 4: Redes Sociais --><div>
+                <h4 class="text-lg font-medium mb-3 uppercase tracking-wider text-beige">Siga-nos</h4>
+                <div class="flex space-x-4">
+                    <!-- Ícones de Redes Sociais (Usando SVG genérico) --><a href="#" class="text-white hover:text-beige transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.8 9.6 4 6.7c-.2.5-.4 1-.4 1.7 4.5 4.8 11.2 5.5 16 2.3-1-.5-1.9-1.2-2.7-2.1z"/></svg>
+                    </a>
+                    <a href="#" class="text-white hover:text-beige transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" class="text-white hover:text-beige transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto border-t border-white/10 mt-8 pt-8 text-center">
+            <p class="text-xs font-light text-white/50">
+                &copy; 2025 Aethel Vestuário. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
